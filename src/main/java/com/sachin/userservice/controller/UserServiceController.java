@@ -1,4 +1,4 @@
-package com.sachin.userservice.Controller;
+package com.sachin.userservice.controller;
 
 
 import org.springframework.web.bind.annotation.GetMapping;
